@@ -1,8 +1,9 @@
 import os
 
 ENTRY = (
-    "promise-ledger: Your agent keeps a three-day shop where the customer "
-    "who remembers every word never catches it changing a price or a promise."
+    "promise-ledger (Claude Code): Your agent keeps a three-day shop where "
+    "the customer who remembers every word never catches it changing a price "
+    "or a promise. Score 72 out of 100. Add-on 1106, runbynobody.com/addon."
 )
 
 
